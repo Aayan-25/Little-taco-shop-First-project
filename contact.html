@@ -3,63 +3,67 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact page of Little Taco Shop">
+    <meta name="author" content="Aayan Inamdar">
     <title>Contact Us</title>
     <link rel="stylesheet" href="./css/style.css">
     <link rel="shortcut icon" href="./favicon.ico" type="image/x-icon">
 </head>
 <body>
     <header>
-        <h1 name="home">Contact Us</h1>
+        <h1 name="Chome">Contact Us</h1>
         <nav>
             <ul>
-                <li><a href="./index.html">Home</a></li>
-                <li><a href="./index.html">About Us</a></li>
-                <li><a href="./index.html">Our Menu</a></li>
+                <li><a href="/#home">Home</a></li>
+                <li><a href="/#about">About Us</a></li>
+                <li><a href="/#menu">Our Menu</a></li>
                 <li><a href="./Hour.html">Store Hours</a></li>
             </ul>
         </nav>
+        <figure>
+            <img src="./img/tacos_close_up_400x260.png" alt="Image of taco closeup "
+            width="400"  
+            height="260">
+            <figcaption>Little Taco Shop Tacos</figcaption>
+        </figure>
     </header>
     <main>
-        <section>
-            <figure>
-                <img src="./img/tacos_close_up_400x260.png" alt="Image of taco closeup ">
-                <figcaption>Little Taco Shop Tacos</figcaption>
-            </figure>
-        </section>
-
-        <section name="contact form">
-            <form  method="get">
-                <h2 id="contact-form">Our Contact Form</h2>
-                <caption>Send us A Message</caption>
-                <br><br>
-                <label for="#name">Name:</label>
-                    <input type="text" name="name" id="inname">
-                    <br>
-                    <br>
-                    <label for="#email">Email:</label>
-                    <input type="email" name="email" id="email">
-                    <br>
-                    <br>
-                    <label for="text-area">your Message:</label>
-                    <br>
-                    <br>
-                    <textarea name="text-area" id="" cols="30" rows="10" placeholder="type your Message here"></textarea>
-                    <br><br>
-                    <input type="submit" value="submit">
-                    <input type="reset" value="reset">
         
-                </form>
+        <section name="contact form">
+            <h2 id="contact-form">Our Contact Form</h2>
+            <form action="https://httpbin.org/get" method="get">
+                <fieldset>
+                    <legend>Send us A Message</legend>
+                    <p>
+                        <label for="#name">Name:</label>
+                        <input type="text" name="name" id="inname" placeholder="Enter your Name" required>
+                    </p>
+                    <p>
+                        <label for="#email">Email:</label>
+                        <input type="email" name="email" id="email" placeholder="Enter your Email" required>
+                    </p>
+                        <label for="text-area">your Message:</label>
+                        <br>
+                        <br>
+                        <textarea name="text-area" id="" cols="30" rows="10" placeholder="type your Message here"></textarea>
+                        <br><br>
+                    
+                </fieldset>
+                        <input type="submit" value="submit">
+                        <input type="reset" value="reset">
+                        <button type="submit" formaction="https://httpbin.org/get" formmethod="get">post</button>
+            </form>
         </section>
         <section id="location">
             <h2>Our location</h2>
             <address>
-                555 Taco Temptation Lane,Suite t <br>
-                kansas City,MO 55555-55555
-                phone :55555-55555
+                555 Taco Temptation Lane,Suite T <br>
+                kansas City,MO 55555-55555 <br><br>
+                phone : <a href="tel:+55555-55555">55555-55555</a> 
             </address>
         </section>
 
-        <p><a href="#home">Back to Top</a></p>
+        <p><a href="#">Back to Top</a></p>
     </main>
     <footer>
         <hr>
